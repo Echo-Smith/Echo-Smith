@@ -11,14 +11,14 @@ $ uptime
 
 <!-- 由 .github/workflows/dashboard.yml 每日自动填充，请勿手改 -->
 <!-- DASH:START -->
-<sub>🤖 GitHub Actions 每天自动刷新 · 最近一次：2026-12-07 UTC · 窗口：近 90 天 · 热力图请看楼下官方版</sub>
+<sub>🤖 GitHub Actions 每天自动刷新 · 最近一次：2026-12-08 UTC · 窗口：近 90 天 · 热力图请看楼下官方版</sub>
 
 > 近况：最近 7 天在蓄力 🔋
 
 | 指标 | 数值 | 点评 |
 | --- | --- | --- |
-| commit | **408** | mirror-memory 吃掉了 52% 的 commit，偏心得很明显 |
-| PR | **41** | 平均 2.2 天一个 |
+| commit | **412** | mirror-memory 吃掉了 52% 的 commit，偏心得很明显 |
+| PR | **40** | 平均 2.2 天一个 |
 | 有贡献的天数 | **47 / 90** | 一半时间在写，一半时间在想写什么 |
 | 最长连更 | **12 天** | 第 13 天在睡觉 |
 | 单日最高 | **33**（2026-10-25，周日） | 周五 = 本人战斗日 |
@@ -26,11 +26,11 @@ $ uptime
 **commit 去哪了**
 
 ```text
-mirror-memory           ████████████████████████  211
+mirror-memory           ████████████████████████  216
 LuminWrite-OSS          ███████████████           136
 Routekeeper             ███                       29
 本页（对，就是这页）    █                         9
-其他公开仓库            ███                       23
+其他公开仓库            ██                        22
 ```
 
 <sub>commit / PR 来自 GitHub contributionsCollection；天数与单日统计全部贡献类型。</sub>
