@@ -1,63 +1,34 @@
-```text
-$ whoami
-> 一个碳基 prompt，正在被 AI 反向调教
-$ uptime
-> 模型越智能，我们做的越轻越薄 —— 这页也是
-```
+### Echo-Smith
 
-不写自我介绍。下面的看板是机器人每天自己刷新的，我连改数字的机会都没有。热力图？官方那张就在楼下。
+模型越智能，外围系统越该轻薄。做面向真实工作流的 Agent 工具、长期记忆与可验证的评测链路。
 
-### 📊 每日战报
+#### Projects
+
+| Project | Focus |
+| --- | --- |
+| [LuminWrite-OSS](https://github.com/Echo-Smith/LuminWrite-OSS) | 中文内容创作 Agent 工作台：单层 Harness 编排、多源检索、风格化写作与评审门禁 |
+| [dsh-hy-memory](https://github.com/Echo-Smith/dsh-hy-memory) | DeepSeek Harness 三层长期记忆插件：会话、项目、个人分层召回与本地侧车 |
+| [mirror-memory](https://github.com/Echo-Smith/mirror-memory) | 结构化 Agent 记忆引擎：置信度权重、生命周期、防复活遗忘与影子快照 |
+| [AI-Resume-Assistant](https://github.com/Echo-Smith/AI-Resume-Assistant) | 证据驱动、隐私优先的中英文简历 Skill，输出单页 A4 |
+| [Routekeeper](https://github.com/Echo-Smith/Routekeeper) | 原生 macOS 网络出口检视与执行隔离实验 |
+
+<sub>Other experiments: [dsh-session-spawn](https://github.com/Echo-Smith/dsh-session-spawn) · [stemcell](https://github.com/Echo-Smith/stemcell) · [speak-to-questionnaire](https://github.com/Echo-Smith/speak-to-questionnaire) · [open-pro](https://github.com/Echo-Smith/open-pro)</sub>
+
+#### Activity (90d)
 
 <!-- 由 .github/workflows/dashboard.yml 每日自动填充，请勿手改 -->
 <!-- DASH:START -->
-<sub>🤖 GitHub Actions 每天自动刷新 · 最近一次：2026-12-22 UTC · 窗口：近 90 天 · 热力图请看楼下官方版</sub>
-
-> 近况：最近 7 天在蓄力 🔋
-
-| 指标 | 数值 | 点评 |
-| --- | --- | --- |
-| commit | **428** | mirror-memory 吃掉了 56% 的 commit，偏心得很明显 |
-| PR | **34** | 平均 2.6 天一个 |
-| 有贡献的天数 | **42 / 90** | 一半时间在写，一半时间在想写什么 |
-| 最长连更 | **12 天** | 第 13 天在睡觉 |
-| 单日最高 | **33**（2026-10-25，周日） | 周三 = 本人战斗日 |
-
-**commit 去哪了**
+<sub>429 commits · 34 PRs · 43/90 active days · 12-day streak · updated 2026-12-22 UTC</sub>
 
 ```text
-mirror-memory           ████████████████████████  240
-LuminWrite-OSS          █████████████             130
-Routekeeper             ███                       29
-本页（对，就是这页）    █                         7
-其他公开仓库            ██                        22
+mirror-memory         ━━━━━━━━━━━━━━━━━━━━━━  240
+LuminWrite-OSS        ━━━━━━━━━━━━            130
+Routekeeper           ━━━                      29
+dsh-session-spawn     ━                         5
+other public          ━━                       25
 ```
-
-<sub>commit / PR 来自 GitHub contributionsCollection；天数与单日统计全部贡献类型。</sub>
 <!-- DASH:END -->
 
-### 🎒 当前装备（AI 相关）
+---
 
-```text
-[主武器]  pi harness（pi-ai + pi-durable + chord）  // LuminWrite TS 重写版的 Agent 底座
-[背包]    PGlite + pgvector                           // 把整个 Postgres 塞进进程，向量顺便带上
-[护甲]    Hono + zod-openapi                          // 先写契约，再写接口
-[饰品]    BYOK：OpenAI / Anthropic 兼容接口            // 你的 key 你做主，模型注册改编自 magpie
-[法术]    MCP                                         // client / server / 沙箱都写过
-[宠物]    Cursor cloud agents                         // LuminWrite 的 PR 大多出自 cursor/* 分支
-[被动]    盲评 + 回归门禁                              // 硬失败不能被平均分抵消
-```
-
-### 🥚 彩蛋
-
-- 🧠 一个被教会**怎么忘记**的 Agent 记忆：用户说"别再提了"，它就真不提，备份恢复之后也不会诈尸 → [mirror-memory](https://github.com/Echo-Smith/mirror-memory)
-- 🧬 拿干细胞分化的思路做方案生成，然后在 README 里自己承认：多花约 47% token，还没证明更好 → [stemcell](https://github.com/Echo-Smith/stemcell)
-- 🎙 对着问卷说"下一题"，它真的翻页 → [speak-to-questionnaire](https://github.com/Echo-Smith/speak-to-questionnaire)
-- 🪆 管理开源版 / 商业版的小工具，被它大哥 [LuminWrite](https://github.com/Echo-Smith/LuminWrite-OSS) 用上了 → [open-pro](https://github.com/Echo-Smith/open-pro)
-
-```diff
-+ 测试通过 ≠ 模型是对的
-+ 每次只改一个变量
-- 一键生成
-- 编数据（看板是机器人填的，想编也插不上手）
-```
+<sub>测试通过 ≠ 模型是对的 · 每次只改一个变量 · 硬失败不能被平均分抵消</sub>
