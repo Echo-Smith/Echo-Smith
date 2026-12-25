@@ -18,14 +18,14 @@
 
 <!-- 由 .github/workflows/dashboard.yml 每日自动填充，请勿手改 -->
 <!-- DASH:START -->
-<sub>410 commits · 39 PRs · 42/90 active days · 12-day streak · updated 2026-12-24 UTC</sub>
+<sub>407 commits · 41 PRs · 42/90 active days · 12-day streak · updated 2026-12-25 UTC</sub>
 
 ```text
 mirror-memory         ━━━━━━━━━━━━━━━━━━━━━━  230
-LuminWrite-OSS        ━━━━━━━━━━━             117
+LuminWrite-OSS        ━━━━━━━━━━━             112
 Routekeeper           ━━━                      29
 dsh-session-spawn     ━                         5
-other public          ━━━                      29
+other public          ━━━                      31
 ```
 <!-- DASH:END -->
 
